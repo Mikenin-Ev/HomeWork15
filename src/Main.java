@@ -3,8 +3,8 @@
 public class Main {
     public static void main(String[] args) {
         Product p1 = new Product(1, "Ноутбук", 50000, "Электроника");
-        Product p2 = new Product(1, "Смартфон", 30000, "Электроника");
-        Product p3 = new Product(2, "Ноутбук", 50000, "Электроника");
+        Product p2 = new Product(3, "Смартфон", 30000, "Электроника");
+        Product p3 = new Product(1, "Ноутбук", 50000, "Электроника");
         Product p4 = new Product(1, "Ноутбук", 50000, "Бытовая техника");
 
         System.out.println(p1);

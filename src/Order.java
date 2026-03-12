@@ -17,19 +17,38 @@ class Order {
 
     @Override
     public boolean equals(Object obj) {
-        if (this == obj) return true;
-        if (obj == null || getClass() != obj.getClass()) return false;
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
         Order order = (Order) obj;
 
-        if (!Objects.equals(customer, order.customer)) return false;
+        if (!Objects.equals(customer, order.customer)) {
+            return false;
+        }
 
-        if (basket == null && order.basket == null) return true;
-        if (basket == null || order.basket == null) return false;
-        if (basket.length != order.basket.length) return false;
+        if (basket == null && order.basket == null) {
+            return true;
+        }
+        if (basket == null || order.basket == null) {
+            return false;
+        }
+        if (basket.length != order.basket.length) {
+            return false;
+        }
 
         for (int i = 0; i < basket.length; i++) {
-            if (basket[i] == null && order.basket[i] != null) return false;
-            if (basket[i] != null && !basket[i].equals(order.basket[i])) return false;
+            if (basket[i] == null && order.basket[i] == null) {
+                continue;
+            }
+            if (basket[i] == null && order.basket[i] != null) {
+                return false;
+            }
+            if (basket[i] != null && !basket[i].equals(order.basket[i])) {
+                return false;
+            }
         }
         return true;
     }
